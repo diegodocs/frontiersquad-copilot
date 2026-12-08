@@ -1,4 +1,7 @@
 {
+    "github.copilot.enable": {
+        "markdown": true
+    },
   "chat.plugins.enabled": true,
   "chat.subagents.allowInvocationsFromSubagents": true
 }
